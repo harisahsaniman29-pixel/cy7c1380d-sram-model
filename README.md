@@ -2,10 +2,6 @@
 
 Behavioural model of a 1K x 32 synchronous burst SRAM, with a self-checking testbench and a Python log parser.
 
-![Read timing](waveform_read_timing.png)
-
-*Read timing from the simulation: DQ holds the old value for tDOH (1.3 ns), goes unknown, and is valid at tCO (3.4 ns) after the clock edge.*
-
 ## What it models
 - 10-bit address (0x000 to 0x3FF), 32-bit data, byte write enables, global write
 - Linear and interleaved 4-beat bursts
